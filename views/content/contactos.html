@@ -1,0 +1,46 @@
+<main>
+    <section id="contactos" class="container py-5">
+        <h2 class="text-center mb-4">Contacto</h2>
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-6">
+                <form method="post" action="procesar.php" enctype="application/x-www-form-urlencoded">
+                    <ul class="row g-3">
+                        <li class="col-md-6">
+                            <label for="nombre" class="form-label fw-bold">Nombre</label>
+                            <input required type="text" name="nombre" class="form-control contacts-form__field" id="nombre" placeholder="Tu nombre">
+                        </li>
+                        <li class="col-md-6">
+                            <label for="apellido" class="form-label fw-bold">Apellido</label>
+                            <input required type="text" name="apellido" class="form-control contacts-form__field" id="apellido" placeholder="Tu apellido">
+                        </li>
+                        <li class="col-md-6">
+                            <label for="telefono" class="form-label fw-bold">Teléfono</label>
+                            <input
+                                    required type="tel"
+                                    pattern="[0-9+ ]{8,20}"
+                                    inputmode="numeric"
+                                    name="telefono"
+                                    class="form-control contacts-form__field"
+                                    id="telefono"
+                                    placeholder="Ej: +54 11 1234 5678"
+                                    title="Ingresa solo números, Ej: +54 11 1234 5678"
+                            >
+                        </li>
+                        <li class="col-md-6">
+                            <label for="email" class="form-label fw-bold">Correo electrónico</label>
+                            <input required type="email" name="email" class="form-control contacts-form__field" id="email" placeholder="tu@email.com">
+                        </li>
+                        <li class="col-12">
+                            <label for="mensaje" class="form-label fw-bold">Mensaje</label>
+                            <textarea required name="mensaje" class="form-control contacts-form__field" id="mensaje" rows="5" placeholder="Escribinos tu consulta..."></textarea>
+                        </li>
+                        <li class="col-12 text-center">
+                            <button type="submit" class="btn btn-product mt-3">Enviar mensaje</button>
+                        </li>
+                    </ul>
+                </form>
+
+            </div>
+        </div>
+    </section>
+</main>
